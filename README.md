@@ -6,7 +6,7 @@ Homebrew installs tools; GNU Stow links curated settings into place. Review the 
 
 `config/` mirrors `~/.config/`; `home/` mirrors other paths under `~/`, so Stow can link settings without copies. `Brewfile` stays at the root for Homebrew's standard workflow, and `scripts/` holds setup actions.
 
-Pi's static global instructions and prompt templates live in this repository. The bootstrap installs the pinned executable [pi-extensions](https://github.com/NhanChau2409/pi-extensions) package, while credentials, caches, history, and machine-specific state stay out of Git.
+Pi's static global instructions and prompt templates live in this repository. The bootstrap installs the pinned executable [pi-extensions](https://github.com/NhanChau2409/pi-extensions) and [`pi-darkroom`](https://github.com/VKniaz/pi-darkroom) packages, while credentials, caches, history, and machine-specific state stay out of Git.
 
 ## Config → symlink target
 

@@ -67,8 +67,11 @@ stow --no-folding --target="$HOME/.config" config
 stow --no-folding --target="$HOME" home
 
 # Let Pi own settings.json; install pinned executable packages, not local settings.
-if ! pi list 2>/dev/null | grep -Fq 'git:github.com/NhanChau2409/pi-extensions@v1.0.0'; then
-  pi install git:github.com/NhanChau2409/pi-extensions@v1.0.0
+if ! pi list 2>/dev/null | grep -Fq 'git:github.com/NhanChau2409/pi-extensions@v1.0.1'; then
+  pi install git:github.com/NhanChau2409/pi-extensions@v1.0.1
+fi
+if ! pi list 2>/dev/null | grep -Fq 'npm:pi-darkroom@0.3.3'; then
+  pi install npm:pi-darkroom@0.3.3
 fi
 
 echo "Ready. Restart Pi to load its package; open Karabiner to grant macOS permissions."
