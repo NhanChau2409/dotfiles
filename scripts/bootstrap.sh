@@ -66,9 +66,9 @@ cd "$ROOT"
 stow --no-folding --target="$HOME/.config" config
 stow --no-folding --target="$HOME" home
 
-# Let Pi own settings.json; install only our pinned package, not local settings.
-if ! pi list 2>/dev/null | grep -Fq 'git:github.com/NhanChau2409/pi-workbench@v0.5.1'; then
-  pi install git:github.com/NhanChau2409/pi-workbench@v0.5.1
+# Let Pi own settings.json; install pinned executable packages, not local settings.
+if ! pi list 2>/dev/null | grep -Fq 'git:github.com/NhanChau2409/pi-extensions@v1.0.0'; then
+  pi install git:github.com/NhanChau2409/pi-extensions@v1.0.0
 fi
 
 echo "Ready. Restart Pi to load its package; open Karabiner to grant macOS permissions."

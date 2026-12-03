@@ -6,7 +6,7 @@ Homebrew installs tools; GNU Stow links curated settings into place. Review the 
 
 `config/` mirrors `~/.config/`; `home/` mirrors other paths under `~/`, so Stow can link settings without copies. `Brewfile` stays at the root for Homebrew's standard workflow, and `scripts/` holds setup actions.
 
-Pi manages its own settings; the bootstrap installs the pinned [pi-workbench](https://github.com/NhanChau2409/pi-workbench) package, while credentials, caches, history, and machine-specific state stay out of Git.
+Pi's static global instructions and prompt templates live in this repository. The bootstrap installs the pinned executable [pi-extensions](https://github.com/NhanChau2409/pi-extensions) package, while credentials, caches, history, and machine-specific state stay out of Git.
 
 ## Config → symlink target
 
@@ -15,12 +15,12 @@ Pi manages its own settings; the bootstrap installs the pinned [pi-workbench](ht
 | `config/aerospace/aerospace.toml` | `~/.config/aerospace/aerospace.toml` |
 | `config/borders/bordersrc` | `~/.config/borders/bordersrc` |
 | `config/ghostty/config.ghostty` | `~/.config/ghostty/config.ghostty` |
-| `config/herdr/config.toml` | `~/.config/herdr/config.toml` |
 | `config/karabiner/karabiner.json` | `~/.config/karabiner/karabiner.json` |
 | `config/nvim/**` | `~/.config/nvim/**` |
 | `config/zsh/**` | `~/.config/zsh/**` |
 | `config/starship.toml` | `~/.config/starship.toml` |
 | `home/.pi/agent/AGENTS.md` | `~/.pi/agent/AGENTS.md` |
+| `home/.pi/agent/prompts/*.md` | `~/.pi/agent/prompts/*.md` |
 | `home/.zshenv` | `~/.zshenv` |
 
 ## Add a tool
