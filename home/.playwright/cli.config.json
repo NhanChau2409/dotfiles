@@ -1,0 +1,13 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "userDataDir": "/Users/nhanchau/.pi/agent/browser-profiles/agent-brave",
+    "launchOptions": {
+      "executablePath": "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser",
+      "headless": false,
+      "ignoreDefaultArgs": [
+        "--disable-blink-features=AutomationControlled"
+      ]
+    }
+  }
+}

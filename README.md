@@ -6,7 +6,7 @@ Homebrew installs tools; GNU Stow links curated settings into place. Review the 
 
 `config/` mirrors `~/.config/`; `home/` mirrors other paths under `~/`, so Stow can link settings without copies. `Brewfile` stays at the root for Homebrew's standard workflow, and `scripts/` holds setup actions.
 
-Pi's static global instructions and prompt templates live in this repository. The bootstrap installs the pinned executable [pi-extensions](https://github.com/NhanChau2409/pi-extensions) and [`pi-darkroom`](https://github.com/VKniaz/pi-darkroom) packages, while credentials, caches, history, and machine-specific state stay out of Git.
+Pi's static global instructions and prompt templates live in this repository. The bootstrap installs the pinned executable [pi-extensions](https://github.com/NhanChau2409/pi-extensions), [`pi-playwright`](https://github.com/guwidoe/pi-playwright), and [`pi-darkroom`](https://github.com/VKniaz/pi-darkroom) packages. Browser profiles, credentials, caches, history, and other machine-specific state stay out of Git.
 
 ## Config → symlink target
 
@@ -21,6 +21,7 @@ Pi's static global instructions and prompt templates live in this repository. Th
 | `config/starship.toml` | `~/.config/starship.toml` |
 | `home/.pi/agent/AGENTS.md` | `~/.pi/agent/AGENTS.md` |
 | `home/.pi/agent/prompts/*.md` | `~/.pi/agent/prompts/*.md` |
+| `home/.playwright/cli.config.json` | `~/.playwright/cli.config.json` |
 | `home/.zshenv` | `~/.zshenv` |
 
 ## Add a tool
